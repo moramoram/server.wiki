@@ -1,5 +1,3 @@
-# moramoram
-
 ## Objective
 - 서비스  배포 + 사용자 받아보는 것 ( ? )
 - 유저 피드백을 받아보는 ( a/b test )
